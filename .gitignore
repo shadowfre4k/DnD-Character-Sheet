@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+*.sqlite3
+
+# Node
+frontend/node_modules/
+
+# Docker
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
